@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holden ERP Solutions Inc. — Calgary, Alberta</title>
-<meta name="description" content="Holden ERP Solutions Inc. is an independent software consulting and development company based in Calgary, Alberta, Canada. Large-scale implementation advice, and publisher of PUMP — Sets, Time, Track.">
+<meta name="description" content="Holden ERP Solutions Inc. is an independent software consulting and development company based in Calgary, Alberta, Canada. Large-scale implementation advice, and publisher of PUMP — Sets, Time, Track and Humanity's Last Quiz.">
 <style>
   :root {
     --bg: #ffffff; --bg-soft: #f7f7f9; --ink: #181820; --muted: #5d6068;
@@ -43,7 +43,8 @@
 
   .product { display: flex; gap: 16px; align-items: flex-start; }
   .product .icon { width: 56px; height: 56px; border-radius: 13px; flex-shrink: 0; overflow: hidden; }
-  .product .icon svg { display: block; width: 56px; height: 56px; }
+  .product .icon svg, .product .icon img { display: block; width: 56px; height: 56px; }
+  .product + .product { margin-top: 12px; }
   .product .body { flex: 1; min-width: 0; }
   .product .pname { font-weight: 700; letter-spacing: 1px; font-size: 15px; }
   .product .pname .pu { color: var(--accent-pink); }
@@ -51,6 +52,7 @@
   .product .pdesc { color: var(--muted); font-size: 14px; margin: 6px 0 10px; }
   .product .plinks a { font-size: 14px; font-weight: 600; text-decoration: none; }
   .product .plinks a:hover { text-decoration: underline; }
+  .product .plinks a + a { margin-left: 18px; }
 
   .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
   .facts li { display: flex; gap: 12px; font-size: 15px; flex-wrap: wrap; }
@@ -104,9 +106,26 @@
     </div>
   </div>
 
+  <div class="card product">
+    <div class="icon" aria-hidden="true">
+      <img src="./hlq/icon.png" alt="" width="56" height="56">
+    </div>
+    <div class="body">
+      <div class="pname">Humanity's Last Quiz — Can you still beat the machines?</div>
+      <p class="pdesc">A quiz for iPhone and iPad. Ten questions a round, then see which of 22 AI
+      models from 2023 to 2026 you beat. Play solo, or as a team with family and friends. Free to
+      try, one payment unlocks the full game, no subscription, no ads, works offline.</p>
+      <div class="plinks">
+        <a href="https://apps.apple.com/app/id6844316793">Download on the App Store →</a>
+        <a href="./hlq/">Help and support →</a>
+      </div>
+    </div>
+  </div>
+
   <h2>Legal</h2>
   <ul class="doc-list">
-    <li><a class="card" href="./privacy.html"><span class="arrow">→</span><div class="title">Privacy Policy</div><div class="meta">How PUMP handles your data (TL;DR: it doesn't leave your device).</div></a></li>
+    <li><a class="card" href="./privacy.html"><span class="arrow">→</span><div class="title">PUMP Privacy Policy</div><div class="meta">How PUMP handles your data (TL;DR: it doesn't leave your device).</div></a></li>
+    <li><a class="card" href="./hlq/privacy.html"><span class="arrow">→</span><div class="title">Humanity's Last Quiz Privacy Policy</div><div class="meta">No account, no ads, no tracking. Scores stay on your device.</div></a></li>
     <li><a class="card" href="./terms.html"><span class="arrow">→</span><div class="title">Terms of Service</div><div class="meta">License, disclaimers, governing law.</div></a></li>
   </ul>
 
